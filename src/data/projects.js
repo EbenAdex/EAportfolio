@@ -39,6 +39,26 @@ const projects = [
     liveLink: "https://ca-wedding.vercel.app/",
     githubLink: "https://github.com/EbenAdex/CA-wedding.git",
   },
+  {
+    id: 5,
+    title: "Slotty",
+    category: "Event Ticketing Platform",
+    description:
+      "A Nigerian ticketing platform where hosts publish events and attendees buy QR tickets securely. It includes hard ticket-capacity limits, Paystack payments with host payouts, a gate scanner, and host and admin dashboards, with NDPA-compliant privacy tools.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "NestJS", "MongoDB", "Paystack"],
+    liveLink: "#",
+    githubLink: "https://github.com/EbenAdex/slotty-web.git",
+  },
+  {
+    id: 6,
+    title: "Adesanya Impact Foundation",
+    category: "Foundation Website & Management Platform",
+    description:
+      "A responsive foundation platform featuring scholarship discovery and applications, applicant dashboards, administrative scholarship management, application reviews, notifications, contact forms, newsletter subscriptions, and real-time live support.",
+    stack: ["React", "JavaScript", "CSS", "NestJS", "Prisma", "PostgreSQL", "Socket.IO"],
+    liveLink: "https://adesanyaimpactfoundation.org/",
+    githubLink: "https://github.com/EbenAdex/AIF_INITIATIVE.git",
+  },
 ];
 
 export default projects;

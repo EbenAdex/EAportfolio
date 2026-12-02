@@ -2,6 +2,7 @@ const stackItems = [
   "HTML",
   "CSS",
   "JavaScript",
+  "SQL",
   "React",
   "TypeScript",
   "Next.js",
